@@ -306,6 +306,34 @@ export const sections: Section[] = [
   },
 
   {
+    // La passerelle vers le Private Office, pour ceux qui veulent tout
+    // déléguer. Même encart que sur la page Entreprises, adressé ici aux
+    // trois publics.
+    type: "textImagesSplit",
+    eyebrow: "Aller plus loin",
+    heading: "Et si vous n'aviez plus rien à demander ?",
+    paragraphs: [
+      {
+        label: "Le Private Office",
+        text: "Pour un dirigeant, une famille ou des associés, un personal assistant dédié et son binôme prennent en charge les déplacements, la conciergerie et la vie privée. Ils anticipent ce qui n'a pas encore été demandé.",
+      },
+      {
+        label: "Sans changer d'interlocuteur",
+        text: "Votre référent actuel peut devenir votre personal assistant. La partie professionnelle et la partie privée sont facturées séparément.",
+      },
+    ],
+    images: [
+      {
+        src: "/professionnels/entreprises/conseillere-en-ligne.jpg",
+        alt: "Une conseillère Exuma en ligne, casque sur les oreilles, qui sourit",
+      },
+    ],
+    cta: { label: "Découvrir le Private Office", href: "/private-office" },
+    ctaAlign: "end",
+    imageFitsText: true,
+  },
+
+  {
     type: "finalCta",
     eyebrow: "Prendre contact",
     heading: "Un échange, pas un formulaire",
