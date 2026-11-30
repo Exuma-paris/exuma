@@ -134,14 +134,6 @@ export const sections: Section[] = [
         },
       },
       {
-        title: "Isabelle",
-        description: "",
-        image: {
-          src: "/collaborateurs/portrait-attente.png",
-          alt: "Portrait d'Isabelle, Exuma",
-        },
-      },
-      {
         // Remplace Stéphane Lasnier sur demande (novembre 2026).
         title: "Séverine",
         description: "",
@@ -237,14 +229,6 @@ export const sections: Section[] = [
         image: {
           src: "/collaborateurs/rania-chair-hd.jpg",
           alt: "Portrait de Rania, Exuma",
-        },
-      },
-      {
-        title: "Marjorie",
-        description: "",
-        image: {
-          src: "/collaborateurs/portrait-attente.png",
-          alt: "Portrait de Marjorie, Exuma",
         },
       },
       {
