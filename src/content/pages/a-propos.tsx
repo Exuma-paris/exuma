@@ -118,7 +118,7 @@ export const sections: Section[] = [
     // Organisation par pôles transmise par la direction (octobre 2026), cartes
     // rangées dans cet ordre. Les personnes sans portrait ont le fauteuil vide
     // (`portrait-attente.png`) en attendant la séance photo. Prénom seul, sans
-    // nom de famille (décision novembre 2026), puis seulement le poste.
+    // nom de famille (décision novembre 2026), sans intitulé de poste.
     type: "featureCards",
     eyebrow: "Qui fait le travail",
     heading: "Une équipe organisée en pôles, un interlocuteur pour chaque client",
@@ -127,8 +127,7 @@ export const sections: Section[] = [
     cards: [
       {
         title: "Ludivine",
-        description:
-          "Directrice",
+        description: "",
         image: {
           src: "/collaborateurs/ludivine-chair-hd.jpg",
           alt: "Portrait de Ludivine, Exuma",
@@ -136,18 +135,16 @@ export const sections: Section[] = [
       },
       {
         title: "Isabelle",
-        description:
-          "Responsable du pôle loisir et conciergerie",
+        description: "",
         image: {
-          src: "/collaborateurs/isabelle-chair-hd.jpg",
+          src: "/collaborateurs/portrait-attente.png",
           alt: "Portrait d'Isabelle, Exuma",
         },
       },
       {
         // Remplace Stéphane Lasnier sur demande (novembre 2026).
         title: "Séverine",
-        description:
-          "Conciergerie et Luxury Travel Designer",
+        description: "",
         image: {
           src: "/collaborateurs/severine-chair-hd.jpg",
           alt: "Portrait de Séverine, Exuma",
@@ -155,8 +152,7 @@ export const sections: Section[] = [
       },
       {
         title: "Cécile",
-        description:
-          "Conciergerie et grands comptes",
+        description: "",
         image: {
           src: "/collaborateurs/cecile-chair-hd.jpg",
           alt: "Portrait de Cécile, Exuma",
@@ -164,8 +160,7 @@ export const sections: Section[] = [
       },
       {
         title: "Carole",
-        description:
-          "Luxury Travel Designer",
+        description: "",
         image: {
           src: "/collaborateurs/carole-chair-hd.jpg",
           alt: "Portrait de Carole, Exuma",
@@ -173,8 +168,7 @@ export const sections: Section[] = [
       },
       {
         title: "Tainà",
-        description:
-          "Luxury Travel Designer",
+        description: "",
         image: {
           src: "/collaborateurs/taina-chair-hd.jpg",
           alt: "Portrait de Tainà, Exuma",
@@ -182,8 +176,7 @@ export const sections: Section[] = [
       },
       {
         title: "Hélène",
-        description:
-          "Responsable Back Office",
+        description: "",
         image: {
           src: "/collaborateurs/helene-chair-hd.jpg",
           alt: "Portrait d'Hélène, Exuma",
@@ -192,8 +185,7 @@ export const sections: Section[] = [
       {
         // Initiale gardée pour distinguer les deux Clara.
         title: "Clara C.",
-        description:
-          "Assistante Travel Designer",
+        description: "",
         image: {
           src: "/collaborateurs/clara-cochet-chair-hd.jpg",
           alt: "Portrait de Clara C., Exuma",
@@ -201,8 +193,7 @@ export const sections: Section[] = [
       },
       {
         title: "Clara S.",
-        description:
-          "Assistante Travel Designer",
+        description: "",
         image: {
           src: "/collaborateurs/clara-scalisi-chair-hd.jpg",
           alt: "Portrait de Clara S., Exuma",
@@ -210,8 +201,7 @@ export const sections: Section[] = [
       },
       {
         title: "Caroline",
-        description:
-          "Expertise produit",
+        description: "",
         image: {
           src: "/collaborateurs/caroline-chair-hd.jpg",
           alt: "Portrait de Caroline, Exuma",
@@ -219,8 +209,7 @@ export const sections: Section[] = [
       },
       {
         title: "Gaëlle",
-        description:
-          "Responsable du pôle corporate et VIP",
+        description: "",
         image: {
           src: "/collaborateurs/gaelle-chair-hd.jpg",
           alt: "Portrait de Gaëlle, Exuma",
@@ -228,8 +217,7 @@ export const sections: Section[] = [
       },
       {
         title: "Calvin",
-        description:
-          "Conciergerie et grands comptes",
+        description: "",
         image: {
           src: "/collaborateurs/calvin-chair-hd.jpg",
           alt: "Portrait de Calvin, Exuma",
@@ -237,8 +225,7 @@ export const sections: Section[] = [
       },
       {
         title: "Valéry",
-        description:
-          "Conciergerie et grands comptes",
+        description: "",
         image: {
           src: "/collaborateurs/valery-chair-hd.jpg",
           alt: "Portrait de Valéry, Exuma",
@@ -246,8 +233,7 @@ export const sections: Section[] = [
       },
       {
         title: "Rania",
-        description:
-          "Clientèle corporate",
+        description: "",
         image: {
           src: "/collaborateurs/rania-chair-hd.jpg",
           alt: "Portrait de Rania, Exuma",
@@ -255,17 +241,15 @@ export const sections: Section[] = [
       },
       {
         title: "Marjorie",
-        description:
-          "Clientèle corporate",
+        description: "",
         image: {
-          src: "/collaborateurs/marjorie-chair-hd.jpg",
+          src: "/collaborateurs/portrait-attente.png",
           alt: "Portrait de Marjorie, Exuma",
         },
       },
       {
         title: "Blanche",
-        description:
-          "Séminaires et groupes",
+        description: "",
         image: {
           src: "/collaborateurs/blanche-chair-hd.jpg",
           alt: "Portrait de Blanche, Exuma",
@@ -273,8 +257,7 @@ export const sections: Section[] = [
       },
       {
         title: "Amélie",
-        description:
-          "Communication et marketing",
+        description: "",
         image: {
           src: "/collaborateurs/amelie-chair-hd.jpg",
           alt: "Portrait d'Amélie, Exuma",
