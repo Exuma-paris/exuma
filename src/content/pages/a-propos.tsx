@@ -115,10 +115,10 @@ export const sections: Section[] = [
   },
 
   {
-    // Organisation par pôles transmise par la direction (octobre 2026), cartes
-    // rangées dans cet ordre. Les personnes sans portrait ont le fauteuil vide
-    // (`portrait-attente.png`) en attendant la séance photo. Prénom seul, sans
-    // nom de famille (décision novembre 2026), sans intitulé de poste.
+    // Organisation par pôles transmise par la direction (décembre 2026) :
+    // direction, corporate & VIP, loisir & conciergerie, produit, marketing,
+    // back office. Prénom seul puis le poste. Isabelle et Marjorie retirées
+    // pour le moment, Blanche ne fait plus partie de la liste.
     type: "featureCards",
     eyebrow: "Qui fait le travail",
     heading: "Une équipe organisée en pôles, un interlocuteur pour chaque client",
@@ -127,48 +127,95 @@ export const sections: Section[] = [
     cards: [
       {
         title: "Ludivine",
-        description: "",
+        description: "CEO",
         image: {
           src: "/collaborateurs/ludivine-chair-hd.jpg",
           alt: "Portrait de Ludivine, Exuma",
         },
       },
       {
-        // Remplace Stéphane Lasnier sur demande (novembre 2026).
-        title: "Séverine",
-        description: "",
+        title: "Gaëlle",
+        description: "Responsable Corporate & VIP",
         image: {
-          src: "/collaborateurs/severine-chair-hd.jpg",
-          alt: "Portrait de Séverine, Exuma",
+          src: "/collaborateurs/gaelle-chair-hd.jpg",
+          alt: "Portrait de Gaëlle, Exuma",
+        },
+      },
+      {
+        title: "Valéry",
+        description: "Luxury Business Travel",
+        image: {
+          src: "/collaborateurs/valery-chair-hd.jpg",
+          alt: "Portrait de Valéry, Exuma",
+        },
+      },
+      {
+        title: "Rania",
+        description: "Référente Billetterie & Corporate",
+        image: {
+          src: "/collaborateurs/rania-chair-hd.jpg",
+          alt: "Portrait de Rania, Exuma",
+        },
+      },
+      {
+        title: "Calvin",
+        description: "Luxury Business Travel & Business Development",
+        image: {
+          src: "/collaborateurs/calvin-chair-hd.jpg",
+          alt: "Portrait de Calvin, Exuma",
         },
       },
       {
         title: "Cécile",
-        description: "",
+        description: "Private Office & VIP Concierge",
         image: {
           src: "/collaborateurs/cecile-chair-hd.jpg",
           alt: "Portrait de Cécile, Exuma",
         },
       },
       {
+        title: "Séverine",
+        description: "Senior Luxury Travel Designer & VIP Concierge",
+        image: {
+          src: "/collaborateurs/severine-chair-hd.jpg",
+          alt: "Portrait de Séverine, Exuma",
+        },
+      },
+      {
         title: "Carole",
-        description: "",
+        description: "Senior Travel Designer",
         image: {
           src: "/collaborateurs/carole-chair-hd.jpg",
           alt: "Portrait de Carole, Exuma",
         },
       },
       {
-        title: "Tainà",
-        description: "",
+        title: "Taïna",
+        description: "Junior Travel Design & Assistant",
         image: {
           src: "/collaborateurs/taina-chair-hd.jpg",
-          alt: "Portrait de Tainà, Exuma",
+          alt: "Portrait de Taïna, Exuma",
+        },
+      },
+      {
+        title: "Caroline",
+        description: "Responsable Produit & Partenariats",
+        image: {
+          src: "/collaborateurs/caroline-chair-hd.jpg",
+          alt: "Portrait de Caroline, Exuma",
+        },
+      },
+      {
+        title: "Amélie",
+        description: "Responsable Marketing & Event",
+        image: {
+          src: "/collaborateurs/amelie-chair-hd.jpg",
+          alt: "Portrait d'Amélie, Exuma",
         },
       },
       {
         title: "Hélène",
-        description: "",
+        description: "Senior Back Office",
         image: {
           src: "/collaborateurs/helene-chair-hd.jpg",
           alt: "Portrait d'Hélène, Exuma",
@@ -177,7 +224,7 @@ export const sections: Section[] = [
       {
         // Initiale gardée pour distinguer les deux Clara.
         title: "Clara C.",
-        description: "",
+        description: "Luxury Travel Designer Assistant",
         image: {
           src: "/collaborateurs/clara-cochet-chair-hd.jpg",
           alt: "Portrait de Clara C., Exuma",
@@ -185,66 +232,10 @@ export const sections: Section[] = [
       },
       {
         title: "Clara S.",
-        description: "",
+        description: "Luxury Travel Designer Assistant",
         image: {
           src: "/collaborateurs/clara-scalisi-chair-hd.jpg",
           alt: "Portrait de Clara S., Exuma",
-        },
-      },
-      {
-        title: "Caroline",
-        description: "",
-        image: {
-          src: "/collaborateurs/caroline-chair-hd.jpg",
-          alt: "Portrait de Caroline, Exuma",
-        },
-      },
-      {
-        title: "Gaëlle",
-        description: "",
-        image: {
-          src: "/collaborateurs/gaelle-chair-hd.jpg",
-          alt: "Portrait de Gaëlle, Exuma",
-        },
-      },
-      {
-        title: "Calvin",
-        description: "",
-        image: {
-          src: "/collaborateurs/calvin-chair-hd.jpg",
-          alt: "Portrait de Calvin, Exuma",
-        },
-      },
-      {
-        title: "Valéry",
-        description: "",
-        image: {
-          src: "/collaborateurs/valery-chair-hd.jpg",
-          alt: "Portrait de Valéry, Exuma",
-        },
-      },
-      {
-        title: "Rania",
-        description: "",
-        image: {
-          src: "/collaborateurs/rania-chair-hd.jpg",
-          alt: "Portrait de Rania, Exuma",
-        },
-      },
-      {
-        title: "Blanche",
-        description: "",
-        image: {
-          src: "/collaborateurs/blanche-chair-hd.jpg",
-          alt: "Portrait de Blanche, Exuma",
-        },
-      },
-      {
-        title: "Amélie",
-        description: "",
-        image: {
-          src: "/collaborateurs/amelie-chair-hd.jpg",
-          alt: "Portrait d'Amélie, Exuma",
         },
       },
     ],
